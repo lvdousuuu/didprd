@@ -1,0 +1,15 @@
+{
+  "prd_id": "晚高峰动态加价 2.0",
+  "roles": {
+    "产品": {
+      "issues": [
+        {"desc": "体验问题", "severity": "一般", "dimension": "体验交互"}
+      ]
+    },
+    "技术": {
+      "issues": [
+        {"desc": "性能问题", "severity": "一般", "dimension": "性能"}
+      ]
+    }
+  }
+}

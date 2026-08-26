@@ -1,0 +1,5 @@
+[
+  {"rule_id": "BILL-01", "module": "计费与价格", "conclusion": "必改", "note": "金额单位与精度已写明,但需补充异常兜底", "fix": ["补充金额精度校验与异常兜底说明"]},
+  {"rule_id": "BILL-03", "module": "计费与价格", "conclusion": "建议", "note": "价格变更的展示联动未全覆盖", "fix": ["补充乘客端与司机端展示联动核对"]},
+  {"rule_id": "COUPON-02", "module": "优惠券与营销", "conclusion": "通过", "note": "叠加规则已对齐 PRD-券-003"}
+]

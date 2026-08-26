@@ -1,0 +1,27 @@
+{
+  "pass": true,
+  "checks": {
+    "fabrication": {
+      "pass": true,
+      "allowed_pool": 271,
+      "found": 11,
+      "suspects": []
+    },
+    "consistency": {
+      "pass": true,
+      "direction_features": 6,
+      "prd_features": 19,
+      "missing": []
+    },
+    "coverage": {
+      "pass": true,
+      "key_points": 9,
+      "missing": []
+    },
+    "process": {
+      "pass": true,
+      "leaked": []
+    }
+  },
+  "修改清单": []
+}

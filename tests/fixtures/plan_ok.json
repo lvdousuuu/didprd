@@ -1,0 +1,25 @@
+{
+  "requirement_type": "功能优化",
+  "features": [
+    {"name": "供需驱动高峰判定", "priority": "P0", "fields": ["supplyDemandRatio", "districtId", "cityId"]},
+    {"name": "加价系数计算升级", "priority": "P0", "fields": ["surgeRatio", "surgeScene", "peakFactor"]},
+    {"name": "加价叠加规则调整", "priority": "P0", "fields": ["discountRate", "couponDeduction", "maxDiscount"]},
+    {"name": "乘客端加价展示升级", "priority": "P1", "fields": ["surgeAmount"]},
+    {"name": "司机端加价分成调整", "priority": "P1", "fields": ["driverShareRate"]},
+    {"name": "灰度与熔断", "priority": "P1", "fields": []}
+  ],
+  "questions": {
+    "must_pm": [
+      {"问题": "加价系数上限是否仍保留 3.0,需 PM 拍板", "原因": "影响乘客价格感知与司机收益"},
+      {"问题": "司机端分成从 70% 调至 75% 是否可行,涉及司机激励预算,需 PM 拍板", "原因": "影响成本与司机激励策略"}
+    ],
+    "can_assume": [
+      {"问题": "乘客端加价明细拆分展示位置,先假设复用 1.0 的预估价模块扩展", "原因": "同域实现惯例,风险低"},
+      {"问题": "场景因子取值先按 1.0 的预置高峰 1.2、动态高峰 1.0 展开", "原因": "参考历史 PRD-计费-001 的既有做法"}
+    ],
+    "needs_tech": [
+      {"问题": "供需比 5 分钟粒度的实时计算,高峰并发下服务耗时是否达标,需技术同学确认", "原因": "涉及计算服务性能与并发"},
+      {"问题": "加价系数计算接口的兼容性,新老版本并发调用是否有问题", "原因": "涉及接口兼容"}
+    ]
+  }
+}

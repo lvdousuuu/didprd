@@ -1,0 +1,4 @@
+[
+  {"rule_id": "BILL-01", "module": "计费与价格", "conclusion": "待定", "note": "结论非法"},
+  {"rule_id": "BILL-02", "module": "计费与价格", "conclusion": "必改", "note": "未附修改项"}
+]
